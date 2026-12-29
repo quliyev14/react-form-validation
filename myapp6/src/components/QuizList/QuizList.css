@@ -1,0 +1,13 @@
+.quiz-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+  width: 100%;
+}
+.quiz-item {
+  display: grid;
+  gap: 6px;
+  min-width: 160px;
+  padding: 24px;
+}

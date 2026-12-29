@@ -1,0 +1,15 @@
+.question-card {
+  border: 1px solid #5b93f5;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 14px;
+}
+
+.question-card h3 {
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.question-card p {
+  font-size: 14px;
+}

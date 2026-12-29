@@ -1,0 +1,25 @@
+.quiz-title {
+  text-align: center;
+  font-weight: 400;
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+.quiz-layout {
+  display: grid;
+  grid-template-columns: 1fr 190px;
+  gap: 14px;
+}
+.quiz-actions {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 16px;
+}
+.quiz-exit {
+  margin-top: 20px;
+}
+@media (max-width: 600px) {
+  .quiz-layout {
+    grid-template-columns: 1fr;
+  }
+}

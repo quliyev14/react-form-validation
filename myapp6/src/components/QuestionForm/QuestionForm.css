@@ -1,0 +1,32 @@
+.question-form {
+  border: 1px solid #5b93f5;
+  border-radius: 8px;
+  padding: 14px;
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.question-form h3 {
+  font-size: 16px;
+}
+
+.question-form textarea,
+.field {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccd;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.question-form textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+
+.option-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

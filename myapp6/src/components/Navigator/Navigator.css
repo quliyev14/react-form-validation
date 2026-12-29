@@ -1,0 +1,43 @@
+.navigator {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 12px;
+}
+.navigator-head {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.navigator-head button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font: inherit;
+}
+.navigator p {
+  margin-bottom: 8px;
+}
+.navigator-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 26px);
+  gap: 8px;
+  justify-content: center;
+}
+.dot {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  background: #ffaaae;
+  color: #fff;
+  cursor: pointer;
+}
+
+.dot.answered {
+  background: #abbefc;
+}
+
+.dot.current {
+  border-color: #222;
+}
