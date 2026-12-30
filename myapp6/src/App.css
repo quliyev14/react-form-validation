@@ -1,38 +1,69 @@
-.App {
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #3685fe;
+  font-family: sans-serif;
+  color: #111;
+}
+
+.app {
+  max-width: 732px;
+  margin: 0 auto;
+  padding: 40px 12px;
+}
+
+.app-title {
+  background: #fff;
+  color: #ff6666;
   text-align: center;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 0 auto 54px;
+  max-width: 503px;
+  font-size: 30px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.panel {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.center {
+  text-align: center;
+  display: grid;
+  gap: 16px;
+  justify-items: center;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.btn {
+  border: 0;
+  background: #fff;
+  border-radius: 6px;
+  padding: 10px 22px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  font: inherit;
 }
 
-.App-link {
-  color: #61dafb;
+.btn:hover:not(:disabled) {
+  background: #eef4ff;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.btn.primary {
+  background: #3685fe;
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background: #1f6fe8;
 }
